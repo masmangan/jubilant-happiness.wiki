@@ -1,9 +1,7 @@
 # 1 Brief Description
 
-This use case describes how the Bank Customer uses the ATM to withdraw money to his/her bank account.
+This use case describes how the Human Adder uses the system to add two numbers.
 
 # 2 Actors
 
-## 2.1 Bank Customer
-
-## 2.2 Bank
+## 2.1 Human Adder
